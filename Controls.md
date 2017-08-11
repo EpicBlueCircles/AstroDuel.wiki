@@ -25,6 +25,8 @@ Keyboard controls:
 
 Pressing Escape on the main menu will quit the application.
 
+Menu navigation can be done using the mouse.
+
 It is recommended to play AstroDuel with a controller
 
 As of V0.32, the campaign can be played with keyboard controls, which are the same as they are for local multiplayer
